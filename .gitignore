@@ -1,0 +1,15 @@
+# Build & release artifacts (upload zips to GitHub Releases instead)
+release/
+*.zip
+
+# Local analysis dumps & logs
+analysis/
+*.log
+*.dmp
+*.cache
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
